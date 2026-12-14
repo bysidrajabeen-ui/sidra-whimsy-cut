@@ -1,26 +1,44 @@
-/* Whimsy Cut - Personal AI Video Editor */
-/* Scrapbook aesthetic with warm, whimsical colors */
-
 :root {
-  --bg: #fdf6ec;
-  --bg-secondary: #f5e8d0;
-  --fg: #2d1b00;
-  --muted: #6b4f3f;
-  --accent: #c47f61;
-  --accent-secondary: #a85c41;
+  --primary: #6366f1;
+  --bg: #f8fafc;
+  --text: #1e293b;
   --card: #ffffff;
-  --card-hover: #f0e4d0;
-  --border: #d9c5b5;
-  --success: #4a3b28;
-  --timeline-bg: #e8d5c0;
 }
 
-/* ... (rest of CSS from the project) ... */
+body {
+  margin: 0;
+  padding: 0;
+  background: #e2e8f0; /* App-like background */
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+}
 
-/* Reduced motion */
-@media (prefers-reduced-motion: reduce) {
-  * {
-    transition: none !important;
-    animation: none !important;
-  }
+/* This container makes it look like an app in the browser */
+.app {
+  width: 100%;
+  max-width: 450px; /* iPhone width */
+  background: var(--bg);
+  height: 100%;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  overflow-y: auto;
+  position: relative;
+}
+
+.step-content {
+  padding: 20px;
+}
+
+h2 { font-size: 1.5rem; margin-top: 0; }
+.primary-btn {
+  width: 100%;
+  padding: 1rem;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  cursor: pointer;
 }
