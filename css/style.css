@@ -1,0 +1,26 @@
+/* Whimsy Cut - Personal AI Video Editor */
+/* Scrapbook aesthetic with warm, whimsical colors */
+
+:root {
+  --bg: #fdf6ec;
+  --bg-secondary: #f5e8d0;
+  --fg: #2d1b00;
+  --muted: #6b4f3f;
+  --accent: #c47f61;
+  --accent-secondary: #a85c41;
+  --card: #ffffff;
+  --card-hover: #f0e4d0;
+  --border: #d9c5b5;
+  --success: #4a3b28;
+  --timeline-bg: #e8d5c0;
+}
+
+/* ... (rest of CSS from the project) ... */
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
